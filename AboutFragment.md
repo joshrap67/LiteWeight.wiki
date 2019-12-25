@@ -1,0 +1,1 @@
+This fragment at this time has no actual functionality, it just gives the user information about the app.
