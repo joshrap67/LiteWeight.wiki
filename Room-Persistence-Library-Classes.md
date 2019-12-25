@@ -2,7 +2,7 @@ The "Database" folder in the source code contains all the logic for interacting 
 
 **Entities**
 
-With the Room library, each entity corresponds to a unique table in the database. Currently, there are three entities: WorkoutEntity, MetaEntity, and ExerciseEntity. Note the table names are different than the entity name since I feel a table should have a separate name from the entity. Each instance variable of these classes corresponds to a column in the corresponding table.
+With the Room library, each entity corresponds to a unique table in the database. Currently, there are three entities: [WorkoutEntity](https://github.com/joshrap67/LiteWeight/wiki/WorkoutEntity), [MetaEntity](https://github.com/joshrap67/LiteWeight/wiki/MetaEntity), and [ExerciseEntity](https://github.com/joshrap67/LiteWeight/wiki/ExerciseEntity). Note the table names are different than the entity name since I feel a table should have a separate name from the entity. Each instance variable of these classes corresponds to a column in the corresponding table.
 
 **DAOs**
 
@@ -22,6 +22,4 @@ The ViewModels are a layer above the repository and call the methods of the repo
 
 The database class is very simple and boiler plate. It only needs to be updated by increasing the version number whenever a table's columns are modified, if a table is deleted or created from the DB.
 
-Whenever the version number is increased, a migration must also be made and then added to the constructor of the database instance. The migration must handle whatever change was done. E.g. if a new column was added in the workout_table, the migration must perform a SQL alter table query. This ensures that old data won't be lost whenever the database is updated beacause without this migration, the table is wiped clean.
-
-TODO links
+Whenever the version number is increased, a migration must also be made and then added to the constructor of the database instance. The migration must handle whatever change was done. E.g. if a new column was added in the workout_table, the migration must perform a SQL alter table query. This ensures that old data won't be lost whenever the database is updated because without this migration, the table is wiped clean.
