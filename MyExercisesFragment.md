@@ -1,1 +1,3 @@
-The user can also view all exercises in this fragment and edit them. If editing a default exercise, the user can edit the weight or URL associated with it. If editing a custom one, the user can additionally rename it or delete it entirely. Note that deleting it will remove it from any already made workout.
+The user can view all exercises in this fragment and edit them. Custom exercises can be filtered by switching a switch. If editing a default exercise, the user can edit the weight or URL associated with it. If editing a custom one, the user can additionally rename it or delete it entirely. Note that deleting it will remove it from any already made workout.
+
+There is a limit to how many exercises can be made. I just assumed no one is going to make more than 200.
