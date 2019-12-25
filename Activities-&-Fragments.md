@@ -1,5 +1,11 @@
 Currently there is only one activity, the MainActivity, that houses all the other fragments inside it.
 
+## Activities
+
+* [MainActivity](https://github.com/joshrap67/LiteWeight/wiki/MainActivity)
+
+## Fragments
+
 * [CurrentWorkoutFragment](https://github.com/joshrap67/LiteWeight/wiki/CurrentWorkoutFragment)
 
 * [MyExercisesFragment](https://github.com/joshrap67/LiteWeight/wiki/MyExercisesFragment)
