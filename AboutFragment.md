@@ -1,1 +1,1 @@
-This fragment at this time has no actual functionality, it just gives the user information about the app.
+This fragment at this time has no actual functionality, it just gives the user information about the app. It pulls the version number from the gradle file to display to the user.
