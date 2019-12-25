@@ -1,0 +1,1 @@
+The user can also view all exercises in this fragment and edit them. If editing a default exercise, the user can edit the weight or URL associated with it. If editing a custom one, the user can additionally rename it or delete it entirely. Note that deleting it will remove it from any already made workout.
