@@ -1,1 +1,1 @@
-Welcome to the LiteWeight wiki!
+This app is intended to run only on Android devices at this time. Constraint layouts were used in an effort to ensure the layouts are correct on any sized phone.
