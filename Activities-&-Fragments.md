@@ -1,1 +1,13 @@
-TODO links
+Currently there is only one activity, the MainActivity, that houses all the other fragments inside it.
+
+* [CurrentWorkoutFragment](https://github.com/joshrap67/LiteWeight/wiki/CurrentWorkoutFragment)
+
+* [MyExercisesFragment](https://github.com/joshrap67/LiteWeight/wiki/MyExercisesFragment)
+
+* [MyWorkoutsFragment](https://github.com/joshrap67/LiteWeight/wiki/MyWorkoutsFragment)
+
+* [NewWorkoutFragment](https://github.com/joshrap67/LiteWeight/wiki/NewWorkoutFragment)
+
+* [SettingsFragment](https://github.com/joshrap67/LiteWeight/wiki/SettingsFragment)
+
+* [AboutFragment](https://github.com/joshrap67/LiteWeight/wiki/AboutFragment)
