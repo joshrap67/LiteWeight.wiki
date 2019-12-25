@@ -1,0 +1,3 @@
+This fragment lists all the workouts that the user has created. The top workout is the currently selected one, and all the other workouts are listed in the list view below sorted by most recently used.
+
+The user can also reset any statistics of a given workout, delete it, or edit it to add or remove exercises. When editing, any exercise can be added or removed, but it isn't saved until the user clicks the appropriate button.
