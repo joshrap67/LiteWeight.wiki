@@ -4,4 +4,4 @@ The workout can be reset by either reaching the last day, or by holding down the
 
 The exercises are displayed on a table layout using a pre-defined XML layout for each row. A separate class, "Exercise", was made for these rows just for readability purposes and handles all of the logic for updating the entity and displaying any Android views.
 
-There is also a simple timer that the user can use to either time an exercise or keep track of time between reps. This can be enabled or disabled in the Settings fragment.
+There is also a simple stopwatch that the user can use to either time an exercise or keep track of time between reps. This can be enabled or disabled in the Settings fragment.
