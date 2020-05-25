@@ -1,1 +1,8 @@
-This fragment allows for any user settings to be enabled or disabled and stored in the application's shared preferences. Currently, the user can toggle videos to be viewable when in the Current Workout fragment, toggle a stopwatch to be available in the Current Workout fragment, or toggle between metric and imperial units for weight.
+This fragment allows for any user settings to be enabled or disabled and stored in the application's shared preferences.
+
+### Current Settings:
+
+* Toggle videos in current workout tab
+* Toggle having timer in current workout tab.
+* Toggle having stopwatch in current workout tab.
+* Toggle using metric system or imperial system for weights. 
