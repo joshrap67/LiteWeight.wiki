@@ -1,4 +1,6 @@
-This app is intended to run only on Android devices at this time. Constraint layouts were used in an effort to ensure the layouts are correct on any sized phone.
+This app is intended to run only on Android devices at this time.
 
-Google Play Console
+* [Application Logic Overview](https://github.com/joshrap67/LiteWeight/wiki/Application-Logic-Overview)
+
+Google Play Contact
 email:liteweightdev67@gmail.com
