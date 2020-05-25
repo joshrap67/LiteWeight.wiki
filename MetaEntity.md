@@ -1,5 +1,5 @@
 | id | workoutType | timesCompleted | completedSum | totalSum | currentDay | maxDayIndex | totalDays | workoutName | dateLast | dateCreated | mostFrequentFocus | percentageExercisesCompleted | currentWorkout |
-| --- | --- | | --- | | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- |  --- | --- | --- | --- | --- | --- | --- |
 | 3 | FixedWorkout | 0 | 34 | 65 | 1 | 4 | 5 | Josh's Workout | 2019-08-17T16:52:49 | 2019-08-17T16:52:49 | Legs | 52.3% | true |
 
 Note that I made a poor naming decision with the "totalDays" column. I should have called it "daysPerWeek".
