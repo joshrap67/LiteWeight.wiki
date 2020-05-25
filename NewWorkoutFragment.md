@@ -1,4 +1,4 @@
-This fragment is only accessible by the [MyWorkoutsFragment](https://github.com/joshrap67/LiteWeight/wiki/MyWorkoutsFragment) or if there is no workout found in the [CurrentWorkoutFragment.](https://github.com/joshrap67/LiteWeight/wiki/CurrentWorkoutFragment). I previously had it as one of the drawer menu items but realized that was unnecessary and rather confusing too.
+This fragment is only accessible by the [MyWorkoutsFragment](https://github.com/joshrap67/LiteWeight/wiki/MyWorkoutsFragment) or if there is no workout found in the [CurrentWorkoutFragment.](https://github.com/joshrap67/LiteWeight/wiki/CurrentWorkoutFragment) I previously had it as one of the drawer menu items but realized that was unnecessary and rather confusing too.
 
 This fragment is where workouts are created. There are currently two types of workouts: fixed and flexible. Fixed workouts have a fixed number of days in a given number of weeks (e.g. 4 weeks and 4 days will have a 16 day workout). Flexible workouts only have sequential days. There is a switch that allows the user to switch fixed workouts on or off.
 
