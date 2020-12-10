@@ -3,7 +3,6 @@ Currently there is only one activity, the MainActivity, that houses all the othe
 ## Activities
 
 * [MainActivity](https://github.com/joshrap67/LiteWeight/wiki/MainActivity)
-  * [Services](https://github.com/joshrap67/LiteWeight/wiki/Services)
 
 ## Fragments
 
