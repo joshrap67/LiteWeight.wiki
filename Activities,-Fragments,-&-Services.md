@@ -8,6 +8,8 @@ Currently there is only one activity, the MainActivity, that houses all the othe
 
 * [CurrentWorkoutFragment](https://github.com/joshrap67/LiteWeight/wiki/CurrentWorkoutFragment)
 
+* [MyAccountFragment](https://github.com/joshrap67/LiteWeight/wiki/MyAccountFragment)
+
 * [MyExercisesFragment](https://github.com/joshrap67/LiteWeight/wiki/MyExercisesFragment)
 
 * [MyWorkoutsFragment](https://github.com/joshrap67/LiteWeight/wiki/MyWorkoutsFragment)
