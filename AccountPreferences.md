@@ -1,0 +1,1 @@
+Contains a list of account settings that can be changed. If any settings changed, then that is detected and a request is automatically sent to the backend to update once the fragment goes into OnPause.
