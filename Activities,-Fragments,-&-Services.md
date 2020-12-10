@@ -14,6 +14,8 @@ Currently there is only one activity, the MainActivity, that houses all the othe
 
 * [MyExercisesFragment](https://github.com/joshrap67/LiteWeight/wiki/MyExercisesFragment)
 
+* [ReceivedWorkoutsFragment](https://github.com/joshrap67/LiteWeight/wiki/ReceivedWorkoutsFragment)
+
 * [NewWorkoutFragment](https://github.com/joshrap67/LiteWeight/wiki/NewWorkoutFragment)
 
 * [AppSettingsFragment](https://github.com/joshrap67/LiteWeight/wiki/SettingsFragment)
