@@ -1,5 +1,5 @@
-The user can view all exercises in this fragment and edit them. Custom exercises can be filtered by switching a switch. If editing a default exercise, the user can edit the weight or URL associated with it. If editing a custom one, the user can additionally rename it or delete it entirely. Note that deleting it will remove it from any already made workout.
+The user can view all exercises that are apart of specific focuses. Clicking on a specific exercise within the focus launches the [ExerciseDetailsFragment](https://github.com/joshrap67/LiteWeight/wiki/ExerciseDetailsFragment).
 
-There is a limit to how many exercises can be made. I just assumed no one is going to make more than 200.
+The user can also create exercises in this fragment permitted they have not yet reached the maximum allowed amount.
 
-This may be bad practice, but I opted to save the reference of this fragment in the MainActivity. This is since this is one of the only fragment that has specific user action that wouldn't be persisted using the database. User action such as clicking a specific focus in the focus list. Without saving the view, when the user is brought back to this fragment it would start the view completely fresh and the focus that they last clicked would no longer be selected. I don't really mind doing it this way since it doesn't house a lot of data, and if I was even being more mindful of following Android best practices I'd be saving the data of all fragments in view models anyway.
+The state of the fragment is persisted in the MainActivity in order to save the scroll position and current selected focus.
