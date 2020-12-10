@@ -22,4 +22,4 @@ Currently there is only one activity, the MainActivity, that houses all the othe
 
 * [TimerService/StopwatchService](https://github.com/joshrap67/LiteWeight/wiki/TimerStopwatchServices)
 
-* [FirebaseService]()
+* [FirebaseService](https://github.com/joshrap67/LiteWeight/wiki/FirebaseService)
