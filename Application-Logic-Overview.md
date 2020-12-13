@@ -2,4 +2,4 @@
 
 * [Fragments](https://github.com/joshrap67/LiteWeight/wiki/Fragments)
 
-* [Fragments](https://github.com/joshrap67/LiteWeight/wiki/Services)
+* [Services](https://github.com/joshrap67/LiteWeight/wiki/Services)
