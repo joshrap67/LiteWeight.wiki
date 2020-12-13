@@ -1,0 +1,1 @@
+Lists all the received workouts for the user. It receives them in batches and when the user hits the bottom of the list, it will launch the next batch if there are any left to retrieve.
