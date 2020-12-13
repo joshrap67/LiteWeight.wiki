@@ -1,1 +1,1 @@
-This fragment at this time has no actual functionality, it just gives the user information about the app. It pulls the version number from the gradle file to display to the user.
+This fragment gives the user information about the app such as the version number, privacy policy, and terms and conditions. The user can also send feedback that will cause an email to be sent to the dev email with the user/message.
