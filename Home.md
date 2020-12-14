@@ -6,4 +6,5 @@ LiteWeight is intended to run only on Android devices at this time.
 * [Versioning](https://github.com/joshrap67/LiteWeight/wiki/Versioning)
 
 Google Play Contact 
-email:liteweightdev67@gmail.com
+
+liteweightdev67@gmail.com
