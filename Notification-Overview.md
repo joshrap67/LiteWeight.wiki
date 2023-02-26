@@ -7,7 +7,9 @@ When the app is terminated, the concept of a "silent" notification is moot. Thos
 
 I won't list every notification that can be initiated from this state as to not make this wiki stale in case in the future I add more. Instead I will just focus on one to explain the flow: New Workout.
 
-The push notification gets sent to the phone and a notification is created with a pending intent to the workout activity. This pending intent has an action of NotificationClicked and an extra whose value is the action of the notification (in this case NewWorkout).
+The push notification gets sent to the phone and a notification is created with a pending intent to the workout activity. This pending intent has an extra with the value of action of the notification (in this case NewWorkout). I didn't want to use the literal action field on the intent since I worried that could screw me over in the future since you can only have one action on an intent, but multiple extras.
+
+As the result of a really satisfying refactor in 2.4.0, this is now remarkably simpler and has basically no spaghetti. 
 
 Now comes probably the hackiest part of this app. When the notification is clicked when the app is terminated, it will launch the activity from the pending intent (WorkoutActivity). But, this bypasses the LandingActivity! So there is no data of the current user. So, what I do is detect if that NotificationClicked is part of the action. If it is, I then launch the LandingActivity and set _that_ flag to be the actual action of NewWorkout. When the WorkoutActivity is reloaded, the action is no longer NotificationClicked and I detect that there is an action and will route the user to the appropriate page automatically (note that the LandingActivity guarantees all data is up to date so no need to pass any data).
 
