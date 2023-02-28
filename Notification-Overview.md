@@ -1,4 +1,4 @@
-Notifications are probably the most complex part of this app. Notifications can come from either push notifications (sent from Google Firebase) or from foreground services like the timer or stopwatch.
+Notifications are probably the most complex part of this app. Notifications can come from either push notifications (sent from Google Firebase) or from foreground services like the timer or stopwatch. I utilize EventBus in order to send messages from the services to the activity. This requires that I do not unregister the event bus until the activity is destroyed. If I did it onPause then it would no longer work in the background. Hopefully that doesn't mean my app is malware lmfao.
 
 There are 3 different flows for push notifications.
 
@@ -19,9 +19,13 @@ The push notification gets sent to the phone, received by the Firebase service, 
 
 When the user clicks on the notification, that pending intent will be activated and the WorkoutActivity will handle it in its `onNewIntent` method. The extra that was set in the pending intent is then used to route. So if the action set in the extra was `Friend_Request_Clicked` then it will route the user to the My Friends page.
 
+
 # Notification While Using App
 There is a bit of overlap between this flow and when the app is in the background. The push notification gets sent to the phone, received by the Firebase service, and then a tray notification is created with a pending intent to the workout activity. A message is broadcasted using EventBus with the appropriate message (e.g. `NewFriendRequestMessage` with all the appropriate data inside this POJO). That message is received by the WorkoutActivity and the activity updates models accordingly (e.g. for `NewFriendRequestMessage` it would update the user object to add this request). 
 
 This is where it differs from when the app is in the background. The handler for the first event bus message also sends out another message. The convention I use is the name of the original message appended with "FragmentMessage" so e.g. `NewFriendRequestFragmentMessage`. Now one of two things happens:
 1. User is on a fragment that subscribes to those messages and handles it accordingly (e.g. adds a new friend request if on the friend request page, also cancels the notification from the system tray).
 2. User is not on a fragment that subscribes to those messages in which case the behavior falls back to acting the same as if you clicked the notification while the app was in the background.
+
+Below is a diagram that explains the messaging visually. I can admit that the second layer is not the cleanest thing in the world, but since I don't feel like rewriting the entire app using MVVM and observables, it will have to do. It is much better now that I am using EventBus instead of with LocalBroadcasts since the messages mean that it is easier to follow in my opinion. You can easily find usages of the message and see where it is subscribed, instead of having to track a bunch of intent keys and register actions everywhere.
+![Untitled Diagram drawio(2)](https://user-images.githubusercontent.com/36081235/221718907-b528648c-90c2-447b-b460-cbebc47707fe.png)
