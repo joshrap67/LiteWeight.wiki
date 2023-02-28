@@ -3,7 +3,7 @@ Notifications are probably the most complex part of this app. Notifications can 
 # Silent Notifications
 These are notifications that I use to make the app feel slick. They are never shown as tray notifications to the user. Instead, when they are handled they only broadcast an message that the main activity will capture. They also cancel any notification that might be open using the username (honestly a better design would be to assign a guid to use but for now usernames are enforced to be unique). Once recieved by the WorkoutActivity it will update the user model and then broadcast to any listening fragments that might be listening so they can respond.
 
-A good example would be if a user, say Bob, has been sent a friend request by Alice. If Alice changes her mind and cancels it, that sends out a silent notification to Bob which will remove the notification from the tray. If Bob was on the friend request tab then the fragment handling the message would guarantee that the request is removed from the list.
+A good example would be if a user, say Bob, has been sent a friend request by Alice. If Alice changes her mind and cancels it, that sends out a silent notification to Bob which will remove the notification from his notification tray. If Bob was on the friend request tab then the fragment handling the message would guarantee that the request is removed from the list.
 
 # Notification From App Termination
 When the app is terminated, the concept of a "silent" notification is moot. Those silent notifications are to update models on the frontend. If the app is terminated, obviously nothing can be set and when the user re launches the app they will get the latest data from the server.
