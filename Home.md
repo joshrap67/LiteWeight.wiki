@@ -1,5 +1,7 @@
 LiteWeight is a lightweight workout manager that allows for workouts to be created and managed. Default exercises are provided, and users can create exercises as needed. There are also social aspects to the app where you can add friends and send workouts to other LiteWeight users.
 
+The basic idea is you have a single workout that you are working on. It is not supposed to be a static workout, it is a living and breathing piece of data. You initially create it and can set weights/sets/reps, and when actually doing the workout you can directly edit those values there. It's my belief that it is really satisfying to update the weight to be higher as it shows you are making progress. This is different from the v1 version where when you update the weight for one exercise the weight is updated everywhere due to the way the workouts were setup (pointing to a single record in a DB).
+
 The application interacts with an AWS backend for authentication and database access.
 
 ![image](https://user-images.githubusercontent.com/36081235/179637368-ae55ffee-214a-4809-9653-e8463d6c4791.png)
