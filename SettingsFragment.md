@@ -1,1 +1,0 @@
-This fragment allows for any app settings to be enabled or disabled and stored in the application's shared preferences.
