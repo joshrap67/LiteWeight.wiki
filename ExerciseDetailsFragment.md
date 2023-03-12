@@ -1,1 +1,0 @@
-Where the user can edit a specific exercise's default values or delete it. Not really much to say here it's pretty straight forward.
