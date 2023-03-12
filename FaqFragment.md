@@ -1,1 +1,0 @@
-Very simple fragment that has a list view of tiles with various FAQ.
