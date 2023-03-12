@@ -1,1 +1,0 @@
-Contains a list of all blocked users. Can block new users here or unblock currently blocked users.
