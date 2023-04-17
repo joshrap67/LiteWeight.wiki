@@ -2,7 +2,7 @@ LiteWeight is a lightweight workout manager that allows for workouts to be creat
 
 The basic idea is you have a single workout that you are working on - your "Current Workout". It is not supposed to be a static workout, it is a living and breathing piece of data. You initially create it and can set weights/sets/reps, and when actually doing the workout you can directly edit those values on the CurrentWorkout page while you actually do the workout. It's my belief that it is really satisfying to update the weight to be higher as it shows you are making progress. This is different from the v1 version where when you update the weight for one exercise the weight is updated everywhere due to the way the workouts were setup (pointing to a single exercise record in a DB). Also having the exercise be a new instance per day allows for more fine tuned workouts where one day you might want more weight.
 
-The application interacts with an AWS backend for authentication and database access.
+Below is an architectural diagram of the app.
 ![image](https://user-images.githubusercontent.com/36081235/232550098-5716d842-186c-44ed-9676-b9d2525196c4.png)
 
 
