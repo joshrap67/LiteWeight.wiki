@@ -6,7 +6,7 @@ There are two variables that need to be tracked. `startTimeAbsolute` and `initia
 
 ![image](https://user-images.githubusercontent.com/36081235/232520421-0a91c08a-37f2-444d-93a4-88263e4201eb.png)
 
-The image above shows how a 20 second timer might look if the user stops the timer and waits 30 seconds to start it again. When it first starts, the `initialTimeRemaining` is 20 and the `startTimeAbsolute` is 0. It runs for 10 seconds and the user stops the timer - `initialTimeRemaining` is now set to 10. When the user starts it again, `startTimeAbsolute` is 40 and the timer picks up where it left off at 10 seconds until it finishes 10 seconds later.
+The image above shows how a 20 second timer might look if the user stops the timer and waits 30 seconds to start it again. When it first starts, the `initialTimeRemaining` is 20 seconds and the `startTimeAbsolute` is 0 seconds. It runs for 10 seconds and the user stops the timer - `initialTimeRemaining` is now set to 10. When the user starts it again, `startTimeAbsolute` is set to 40 seconds and the timer picks up where it left off at 10 seconds until it finishes 10 seconds later.
 
 The timer runs on looper that runs every 500ms. It is not done every 1000ms to avoid potential delay in processing time - realistically I could do 900ms. This won't affect the timer since the timer has a precision only up to a single second so if the time remaining is 1200 and then 1700, it will still just show 1 second has elapsed.
 
