@@ -1,0 +1,5 @@
+The MainActivity contains a fragment manager that holds all the fragments that are available. Only one fragment can be loaded in the container at a time. The MainActivity also has a toolbar that all the fragments can interact with in order to change the drawer menu icon to a back button or to change the toolbar title. It keeps the reference to the stopwatch and timer that can be running during the app's lifecycle.
+
+This activity is responsible for consuming [notification events](https://github.com/joshrap67/LiteWeight/wiki/Push-Notifications-Overview) and ensuring the models are updated before sending messages to the fragments.
+
+A custom stack was created to keep track of fragments that have been pressed to provide a more intuitive back button. E.g. if user clicks fragments in this order: 1->2->3->1->3 then pressing the back button will take the user through fragments in this order: 3->1->2 (fragment can only be on the stack once). This also makes it easier to ignore certain fragments when the back button is pressed (e.g. the pending workout fragment would be ignored if it was on the stack since it would never really make sense to go to back to that page).
