@@ -12,6 +12,6 @@ The fragments are relatively self-documenting so I am omitting those from this w
 
 * [LandingActivity](https://github.com/joshrap67/LiteWeight/wiki/LandingActivity)
 
-* [WorkoutActivity](https://github.com/joshrap67/LiteWeight/wiki/WorkoutActivity)
+* [MainActivity](https://github.com/joshrap67/LiteWeight/wiki/MainActivity)
 
 * [SignInActivity](https://github.com/joshrap67/LiteWeight/wiki/SignInActivity)
