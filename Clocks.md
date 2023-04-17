@@ -9,3 +9,6 @@ There are two variables that need to be tracked. `startTimeAbsolute` and `initia
 The image above shows how a 20 second timer might look if the user stops the timer and waits 30 seconds to start it again. When it first starts, the `initialTimeRemaining` is 20 and the `startTimeAbsolute` is 0. It runs for 10 seconds and the user stops the timer - `initialTimeRemaining` is now set to 10. When the user starts it again, `startTimeAbsolute` is 40 and the timer picks up where it left off at 10 seconds until it finishes 10 seconds later.
 
 The timer runs on looper that runs every 500ms. It is not done every 1000ms to avoid potential delay in processing time - realistically I could do 900ms. This won't affect the timer since the timer has a precision only up to a single second so if the time remaining is 1200 and then 1700, it will still just show 1 second has elapsed.
+
+# Stopwatch
+The same general idea of the timer above only `initialTimeRemaining` is replaced with `initialElapsedTime` and the display time is calculated by adding the elapsed time to `initialElapsedTime`.
