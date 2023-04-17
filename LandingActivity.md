@@ -1,1 +1,1 @@
-Very simple activity that is the entry point for the app. This activity checks if there are tokens present in the shared preferences. If so, it routes to the WorkoutActivity. Else, the SignInActivity.
+Very simple activity that is the entry point for the app. This activity checks if there are tokens present in the shared preferences. If so, it routes to the [WorkoutActivity](https://github.com/joshrap67/LiteWeight/wiki/WorkoutActivity). Else, the [SignInActivity](https://github.com/joshrap67/LiteWeight/wiki/SignInActivity).
