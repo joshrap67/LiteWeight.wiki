@@ -1,6 +1,6 @@
 LiteWeight is a lightweight workout manager that allows for workouts to be created and managed. Default exercises are provided, and users can create exercises as needed. There are also social aspects to the app where you can add friends and send workouts to other LiteWeight users.
 
-The basic idea is you have a single workout that you are working on. It is not supposed to be a static workout, it is a living and breathing piece of data. You initially create it and can set weights/sets/reps, and when actually doing the workout you can directly edit those values there. It's my belief that it is really satisfying to update the weight to be higher as it shows you are making progress. This is different from the v1 version where when you update the weight for one exercise the weight is updated everywhere due to the way the workouts were setup (pointing to a single record in a DB).
+The basic idea is you have a single workout that you are working on - your "Current Workout". It is not supposed to be a static workout, it is a living and breathing piece of data. You initially create it and can set weights/sets/reps, and when actually doing the workout you can directly edit those values on the CurrentWorkout page while you actually do the workout. It's my belief that it is really satisfying to update the weight to be higher as it shows you are making progress. This is different from the v1 version where when you update the weight for one exercise the weight is updated everywhere due to the way the workouts were setup (pointing to a single exercise record in a DB). Also having the exercise be a new instance per day allows for more fine tuned workouts where one day you might want more weight.
 
 The application interacts with an AWS backend for authentication and database access.
 
@@ -9,9 +9,11 @@ The application interacts with an AWS backend for authentication and database ac
 
 LiteWeight is intended to run only on Android devices at this time.
 
-* [Activities](https://github.com/joshrap67/LiteWeight/wiki/Activities)
+* [Application Design](https://github.com/joshrap67/LiteWeight/wiki/Application-Design)
 
-* [Fragments](https://github.com/joshrap67/LiteWeight/wiki/Fragments)
+* [Clocks](https://github.com/joshrap67/LiteWeight/wiki/Clocks)
+
+* [Push Notifications](https://github.com/joshrap67/LiteWeight/wiki/Push-Notifications-Overview)
 
 * [Services](https://github.com/joshrap67/LiteWeight/wiki/Services)
 
