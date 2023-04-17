@@ -1,4 +1,4 @@
-This activity is a bit of a mess due to essentially four screens being handled here - done this way I wanted the UI to feel very responsive. The activity manipulates a ViewFlipper to flip between: Sign In, Sign Up, Confirm Account, and Reset Password. All make calls to Cognito in order to create an account or sign in.
+This activity is a bit of a mess due to essentially four screens being handled here - done this way since I wanted the UI to feel very responsive. The activity manipulates a ViewFlipper to flip between: Sign In, Sign Up, Confirm Account, and Reset Password. All make calls to Cognito in order to create an account or sign in.
 
 A potential refactor would involve having a proxy between the app and cognito that way the app is not as coupled to cognito. I did not do that in order to minimize latency - Cognito API calls are much faster than lambdas.
 
