@@ -8,6 +8,8 @@ This is kind of a poor man's MVVM since I was not really aware of MVVM when I cr
 
 The pattern only breaks in the event of a "blind send" - that is, an API request where I don't want to await the result and show a loading dialog. One such example is marking all workouts as seen. That is not something I want to make the user wait on. So in those instances, the view technically will be updating the user model since it will be setting the workouts to sent so the UI can immediately update. But since it holds the same reference to the global user object, it is duplicating the logic in the manager. I can admit this leaves a bad taste in my mouth but I'm not sure what can realistically be done at this time. I experimented with forcing the UI to update without actually setting the model (such as manually setting all workouts as seen in the UI) but the issue with this is if for some reason the API call takes too long, when you come back to the page it would appear that your action did not take place.
 
+The fragments are relatively self-documenting so I am omitting those from this wiki. Below are the three activities of the app.
+
 * [LandingActivity](https://github.com/joshrap67/LiteWeight/wiki/LandingActivity)
 
 * [WorkoutActivity](https://github.com/joshrap67/LiteWeight/wiki/WorkoutActivity)
