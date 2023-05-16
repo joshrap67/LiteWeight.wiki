@@ -2,7 +2,7 @@ The timer and stopwatch both use similar logic to track their time. I did not us
 
 # Timer
 
-There are two variables that need to be tracked. `startTimeAbsolute` and `initialTimeRemaining`. The variable `startTimeAbsolute` is the UTC timestamp when the timer starts (milliseconds). The variable `initialTimeRemaining` is as the name implies, it is initial time remaining on the timer in milliseconds. When the timer starts, this value is equal to the timer duration. But if the timer is paused at any time, `initialTimeRemaining` is set to the amount of milliseconds left on the timer. The actual time remaining to show on the timer is calculated by subtracting `startTimeAbsolute` from the current system time. The time remaining is set to a livedata property that any view can listen to.
+There are two variables that need to be tracked. `startTimeAbsolute` and `initialTimeRemaining`. The variable `startTimeAbsolute` is the UTC timestamp when the timer starts (milliseconds). The variable `initialTimeRemaining` is as the name implies, it is initial time remaining on the timer in milliseconds. When the timer starts, this value is equal to the timer duration. But if the timer is paused at any time, `initialTimeRemaining` is set to the amount of milliseconds left on the timer. The actual time remaining to show on the timer is calculated by `initialTimeRemaining - currentTimeMillis - startTimeAbsolute`. The time remaining is set to a livedata property that any view can listen to.
 
 ![image](https://user-images.githubusercontent.com/36081235/232520421-0a91c08a-37f2-444d-93a4-88263e4201eb.png)
 
