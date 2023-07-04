@@ -1,1 +1,0 @@
-Very simple activity that is the entry point for the app. This activity checks if there are tokens present in the shared preferences. If so, it routes to the [MainActivity](https://github.com/joshrap67/LiteWeight/wiki/MainActivity). Else, the [SignInActivity](https://github.com/joshrap67/LiteWeight/wiki/SignInActivity).
