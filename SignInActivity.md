@@ -1,5 +1,0 @@
-This activity is a bit of a mess due to essentially four screens being handled here - done this way since I wanted the UI to feel very responsive. The activity manipulates a ViewFlipper to flip between: Sign In, Sign Up, Confirm Account, and Reset Password. All make calls to Cognito in order to create an account or sign in.
-
-A potential refactor would involve having a proxy between the app and cognito that way the app is not as coupled to cognito. I did not do that in order to minimize latency - Cognito API calls are much faster than lambdas.
-
-Using the power of google sign in, if a user puts a gmail for signing up they can skip the confirm code section entirely by signing in to their gmail account in order to verify their identity. This was a huge pain to do and it makes use of the google-services.json that contains the client id/secret of the app in Firebase. I remember it took forever to make work and I'm pretty sure the key to fixing my problems was to link my Firebase account to my playstore account.
