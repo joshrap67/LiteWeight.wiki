@@ -10,10 +10,7 @@ The pattern only breaks in the event of a "blind send" - that is, an API request
 
 The fragments are relatively self-documenting so I am omitting those from this wiki. Below are the three activities of the app.
 
-https://github.com/joshrap67/LiteWeight/wiki/Login-Flow
 
-* [LandingActivity](https://github.com/joshrap67/LiteWeight/wiki/LandingActivity)
+* [Login Flow](https://github.com/joshrap67/LiteWeight/wiki/Login-Flow)
 
 * [MainActivity](https://github.com/joshrap67/LiteWeight/wiki/MainActivity)
-
-* [SignInActivity](https://github.com/joshrap67/LiteWeight/wiki/SignInActivity)
