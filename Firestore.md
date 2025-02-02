@@ -23,6 +23,10 @@ service cloud.firestore {
       allow read: if request.auth != null && request.auth.uid == resource.data.recipientId
       allow write: if false
     }
+    match /complaints/{document}/{documents=**} {
+      allow read: if false
+      allow write: if false
+    }
   }
 }
 
