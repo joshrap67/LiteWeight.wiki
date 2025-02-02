@@ -8,6 +8,8 @@ Below is an architectural diagram of the app/API.
 
 LiteWeight is intended to run only on Android devices at this time.
 
+* [API](https://github.com/joshrap67/LiteWeight/wiki/API)
+
 * [Application Design](https://github.com/joshrap67/LiteWeight/wiki/Application-Design)
 
 * [Clocks](https://github.com/joshrap67/LiteWeight/wiki/Clocks)
